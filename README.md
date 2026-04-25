@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./docs/bizpulse-header.svg" alt="bizpulse — Personal Business Health Dashboard" width="100%">
+  <img src="https://raw.githubusercontent.com/izag8216/bizpulse/main/docs/bizpulse-header.svg" alt="bizpulse — Personal Business Health Dashboard" width="100%">
 </p>
 
 <p align="center">
